@@ -3,4 +3,4 @@
 * list of required tools and components (links to components)
 * schematic diagram
 * software components needed (links to toolchain, libraries)
-* overview of code : point out how to configure pins, number of LED, tune the accelerometers, etc..
+* overview of code : point out how to configure pins, number of LED, tune the accelerometers, describe what main loop does, etc..
